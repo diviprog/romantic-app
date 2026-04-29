@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+.venv/
+.DS_Store
+package-lock\ 2.json
+*.md
+!README.md
